@@ -1,4 +1,4 @@
-Sidebar* Base
+* Base
     * [Home](https://github.com/DUNE-DAQ/drunc/wiki)
     * [Release notes](https://github.com/DUNE-DAQ/drunc/wiki/Release-notes)
     * [Check before merging](https://github.com/DUNE-DAQ/drunc/wiki/Before-merging)
